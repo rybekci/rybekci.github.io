@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Follow a bestselling jacket through a 30-day return window. Compare units sold with the margin left after refunds and handling costs.">
+  <meta name="author" content="Recep Bekci">
+  <title>Can a bestseller be bad for business? | Recep Bekci</title>
+  <link rel="icon" type="image/svg+xml" href="../images/flower.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="experiments.css">
+  <script defer src="experiments.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="../index.html" aria-label="Recep Bekci, home">
+      <img src="../images/flower.svg" alt="" width="25" height="33">
+      <span>Recep Bekci</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="../writing.html" aria-current="location">Writing</a>
+      <a href="../research.html">Research</a>
+      <a href="../teaching.html">Teaching</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="essay">
+    <article>
+      <section class="experiment" data-model="returns" aria-labelledby="question">
+        <p class="eyebrow">Assortment</p>
+        <h1 id="question">Can a bestseller be bad for business?</h1>
+        <p class="lede">On launch day, the navy jacket sells twice as many units as the rust one. Customers have 30 days to return either jacket.</p>
+        <div class="play" hidden>
+          <div class="pair">
+            <div class="product">
+              <strong>Navy · 40 sold</strong>
+              <div class="units" aria-hidden="true"></div>
+              <span class="sales"></span>
+            </div>
+            <div class="product">
+              <strong>Rust · 20 sold</strong>
+              <div class="units" aria-hidden="true"></div>
+              <span class="sales"></span>
+            </div>
+          </div>
+          <div class="controls">
+            <span>1</span>
+            <input type="range" id="day" min="1" max="30" value="1">
+            <span>30</span>
+          </div>
+          <label for="day">Days since launch <strong id="elapsed"></strong></label>
+          <p class="outcome" aria-live="polite"></p>
+          <button type="button" class="reveal" aria-expanded="false" aria-controls="math">Show the calculation</button>
+          <p class="calculation" id="math" hidden></p>
+        </div>
+        <noscript>Turn on JavaScript to follow the returns day by day, or read the example below.</noscript>
+      </section>
+
+      <div class="reader">
+        <a class="byline" href="../index.html#about">
+          <img class="portrait" src="../images/portrait.webp" width="52" height="52" alt="">
+          <span><strong>Recep Bekci</strong><br>Operations Research at the University of Waterloo</span>
+        </a>
+        <div class="prose">
+          <h2>Which jacket gets the front window?</h2>
+          <p>On the first day, navy looks like the obvious choice. At $25 in margin per sale,
+            it brings in $1,000. The rust jacket earns half that much. You have space to feature
+            just one of them again next month.</p>
+          <p>Now move the clock forward. Imagine that the navy jacket runs a little small.
+            By day 30, customers have returned 20 of the 40 navy jackets. Just two of the 20 rust
+            jackets have come back.</p>
+          <p>Each return reverses the $25 margin and costs another $5 to process. That leaves
+            $400 for navy and $440 for rust. Navy still leads in units kept, 20 to 18.
+            The extra work of handling returns tips the decision toward rust.</p>
+          <h2>Give each sale the same clock</h2>
+          <p>The numbers in this example are fictional. Both jackets went on sale at the same time
+            so we could watch the comparison unfold. In a real store, you might compare a new arrival
+            with an item that’s been on the shelf for weeks.</p>
+          <p>A jacket sold yesterday has had one day to come back. A jacket sold three weeks ago
+            has had 21. Comparing their return rates today gives the newer item a head start.</p>
+          <p>In our work on product offerings, Mehmet Gümüş, Sentao Miao and I study how to choose
+            an assortment while learning both what customers buy and what they send back.
+            The tricky part is that the next assortment decision can arrive before the returns do.</p>
+          <p>One place to start is to compare purchases of the same age. How many jackets came back
+            within seven days of purchase for each style? That’s a question you can answer for last
+            week’s sales while the rest of the return window is still open.</p>
+        </div>
+        <aside class="source" aria-label="Related research">
+          <h2 class="eyebrow">Related research</h2>
+          <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3952923">Return Concerned Adaptive Control of Product Offerings <span class="arrow" aria-hidden="true">↗</span></a>
+          <p>With Mehmet Gümüş and Sentao Miao · Working paper</p>
+        </aside>
+      </div>
+    </article>
+
+    <div class="more">
+      <a href="../writing.html">← All writing</a>
+      <a href="sales-after-a-stockout.html">Did Store B sell more because you sent it more? <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </main>
+
+  <footer>
+    <a href="../index.html">© 2026 Recep Bekci</a>
+    <a href="../contact.html">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

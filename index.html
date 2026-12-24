@@ -1,78 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Personal academic website of Recep Bekci, Assistant Professor at University of Waterloo.">
-    <title>Recep Bekci | University of Waterloo</title>
-    <link rel="icon" type="image/svg+xml" href="images/flower.svg">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=Inter:wght@300;400;600&display=swap"
-        rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Recep Bekci, Assistant Professor of Operations Research at the University of Waterloo. Writing and research on pricing, inventory and customer choice.">
+  <meta name="author" content="Recep Bekci">
+  <title>Recep Bekci | University of Waterloo</title>
+  <link rel="icon" type="image/svg+xml" href="images/flower.svg">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="index.html" aria-label="Recep Bekci, home">
+      <img src="images/flower.svg" alt="" width="25" height="33">
+    </a>
+    <nav aria-label="Main">
+      <a href="writing.html">Writing</a>
+      <a href="research.html">Research</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
 
-    <header class="top-nav">
-        <div class="nav-container">
-            <div class="logo">
-                <a href="index.html">Recep Bekci</a>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="research.html">Research</a></li>
-                    <li><a href="teaching.html">Teaching</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+  <main id="main">
+    <section class="identity" aria-labelledby="name">
+      <div>
+        <h1 id="name">Recep Bekci</h1>
+        <p>Assistant Professor of Operations Research<br>
+          <a href="https://uwaterloo.ca/management-science-engineering/">University of Waterloo</a>
+        </p>
+      </div>
+      <img class="portrait" src="images/portrait.webp" width="160" height="160" alt="Recep Bekci">
+    </section>
 
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <section aria-label="Selected writing">
+      <a class="feature" href="writing/sales-after-a-stockout.html">
+        <span class="eyebrow">Inventory</span>
+        <h2>Did Store B sell more because you <em>sent it more?</em></h2>
+        <span class="action">Try it yourself <span class="arrow" aria-hidden="true">→</span></span>
+        <img src="images/jackets.svg" alt="" width="323" height="245">
+      </a>
+      <a class="entry" href="writing/price-quotes.html">How long should a price quote last?
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="entry" href="writing/returns.html">Can a bestseller be bad for business?
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
 
-    <main class="content-wrapper centered-layout">
-        <section class="intro-section">
-            <div class="profile-header">
-                <img src="images/profile.jpg" alt="Recep Bekci" class="profile-img-small">
-                <div class="profile-text">
-                    <h1>Recep Bekci</h1>
-                    <p class="title">Assistant Professor</p>
-                    <p class="institution">University of Waterloo</p>
-                </div>
-            </div>
+    <section class="bio prose" aria-labelledby="about">
+      <h2 id="about">About me</h2>
+      <p>I’m an Assistant Professor of Operations Research in the Department of
+        <a href="https://uwaterloo.ca/management-science-engineering/">Management Science and Engineering</a>
+        at the University of Waterloo.</p>
+      <p>I study how the decisions we make today shape what we can learn tomorrow.
+        My <a href="research.html">research</a> combines operations research and machine learning to help
+        retailers manage inventory, set prices and decide which products to offer.</p>
+      <p>I received my PhD in Operations Management from McGill University, where I was advised by
+        Mehmet Gümüş and Sentao Miao. I earned my BSc in Industrial Engineering from Bilkent University.</p>
+    </section>
+  </main>
 
-            <div class="bio-text">
-                <p class="lead">
-                    I am an Assistant Professor of Operations Research in the Department of
-                    <a href="https://uwaterloo.ca/management-science-engineering/" target="_blank">Management Science
-                        and Engineering</a>
-                    at the University of Waterloo.
-                </p>
-                <p class="lead">
-                    My research focuses on data-driven optimization models for decision-making under uncertainty.
-                    I combine techniques from operations research and machine learning to solve problems in
-                    <strong>inventory control</strong>, <strong>revenue management</strong>, and <strong>assortment
-                        optimization</strong>.
-                </p>
-                <p class="lead">
-                    Previously, I received my Ph.D. in Operations Management from McGill University, advised by
-                    Mehmet Gümüş and Sentao Miao. Before that, I earned my BSc in Industrial Engineering from Bilkent
-                    University.
-                </p>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        &copy; 2026 Recep Bekci
-    </footer>
-
-    <script src="script.js"></script>
+  <footer>
+    <a href="index.html">© 2026 Recep Bekci</a>
+    <a href="contact.html">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
+  </footer>
 </body>
-
 </html>

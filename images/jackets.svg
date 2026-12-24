@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 0 323 245">
+  <style>
+    :root { --ink:#1b211e; --paper:#faf8f2; --teal:#204a48; --coral:#df4d34 }
+    @media (prefers-color-scheme:dark) {
+      :root { --ink:#f4efe2; --paper:#1d211f; --teal:#7eb3aa; --coral:#f07555 }
+    }
+  </style>
+  <defs>
+    <pattern id="grain" width="3.3" height="3.3" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <circle cx="1" cy="1" r=".72" fill="var(--ink)"/>
+    </pattern>
+    <symbol id="jacket" viewBox="0 0 160 196">
+      <path d="M80 32V15c15-8-4-20-7-7M23 58l57-29 57 29Z" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+      <path fill="currentColor" d="M61 28 30 42Q22 45 18 62L1 155l22 6 17-68-8 96Q52 194 75 191l5-7 5 7q23 3 43-2l-8-96 17 68 22-6-17-93q-4-17-12-20L99 28Z"/>
+      <g fill="url(#grain)">
+        <path d="m35 64-17 94 5 3 16-66-4 83 10-51ZM123 65l-1 33 15 63 9-4ZM80 83l-6 107 7-6 6 7-2-90Z"/>
+        <path d="M35 183q20 5 40-1v9q-20 3-43-2Zm52 0q18 5 40 0l1 6q-22 5-43 2Z"/>
+      </g>
+      <path d="M61 28q19 13 38 0L80 94Z" fill="var(--paper)"/>
+      <path d="M61 28q19 8 38 0L80 47Z" fill="var(--ink)"/>
+      <g stroke="var(--paper)" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m61 28-12 19 11 3-9 6 29 39 29-39-9-6 11-3-12-19M80 94v90M45 122l23 5-1 6-23-5ZM115 122l-23 5 1 6 23-5ZM95 84l18-4M3 147l21 6M157 147l-21 6"/>
+      </g>
+      <g fill="var(--paper)"><circle cx="85" cy="104" r="2.1"/><circle cx="85" cy="122" r="2.1"/><circle cx="85" cy="140" r="2.1"/></g>
+    </symbol>
+  </defs>
+  <path d="M13 23H282" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+  <g style="color:var(--teal)" transform="rotate(6 94 24)"><use href="#jacket" x="6" y="18" width="175" height="214"/></g>
+  <g style="color:var(--coral)" transform="rotate(-5 198 23)"><use href="#jacket" x="110" y="18" width="175" height="214"/></g>
+</svg>
