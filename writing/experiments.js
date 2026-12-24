@@ -129,3 +129,26 @@ toggle.addEventListener('click', () => {
 window.addEventListener('pageshow', update);
 update();
 experiment.querySelector('.play').hidden = false;
+
+const hint = experiment.querySelector('.slide-hint');
+if (hint) {
+  hint.insertAdjacentHTML('afterbegin', `
+    <svg viewBox="0 0 46 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path pathLength="1" d="M44 4C27 2 12 6 3 21L4 11 3 21 13 18"/>
+    </svg>`);
+  // On a short screen, start the hint when the slider comes into view.
+  const observer = new IntersectionObserver(([entry]) => {
+    if (entry.intersectionRatio < .9) return;
+    observer.disconnect();
+    if (slider.value !== slider.defaultValue) return;
+    const position = (slider.valueAsNumber - slider.min) / (slider.max - slider.min);
+    hint.style.setProperty('--position', position);
+    hint.classList.add('visible');
+  }, { threshold: .9 });
+
+  slider.addEventListener('input', () => {
+    observer.disconnect();
+    hint.classList.remove('visible');
+  }, { once: true });
+  observer.observe(slider);
+}

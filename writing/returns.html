@@ -31,8 +31,8 @@
   </script>
   <link rel="icon" type="image/svg+xml" href="../images/flower.svg">
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="experiments.css">
-  <script defer src="experiments.js"></script>
+  <link rel="stylesheet" href="experiments.css?v=5">
+  <script defer src="experiments.js?v=5"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -71,6 +71,7 @@
           <div class="controls">
             <span>1</span>
             <input type="range" id="day" min="1" max="30" value="1">
+            <span class="slide-hint" aria-hidden="true" data-nosnippet>Slide to advance time</span>
             <span>30</span>
           </div>
           <label for="day">Days since launch <strong id="elapsed"></strong></label>

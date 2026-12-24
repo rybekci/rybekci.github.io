@@ -31,8 +31,8 @@
   </script>
   <link rel="icon" type="image/svg+xml" href="../images/flower.svg">
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="experiments.css">
-  <script defer src="experiments.js"></script>
+  <link rel="stylesheet" href="experiments.css?v=5">
+  <script defer src="experiments.js?v=5"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -71,6 +71,7 @@
           <div class="controls">
             <span id="sent-a">8</span>
             <input id="split" aria-label="Jackets sent to Store A" aria-describedby="split-label" type="range" min="5" max="15" value="8">
+            <span class="slide-hint" aria-hidden="true" data-nosnippet>Slide to change allocation</span>
             <span id="sent-b">12</span>
           </div>
           <label for="split" id="split-label">Split the 20 jackets between stores</label>

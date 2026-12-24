@@ -34,12 +34,13 @@
 .sales span { color: var(--sub); }
 .sales span::before { content: ' · '; }
 .controls {
+  position: relative;
   max-width: 44rem;
   display: grid;
   grid-template-columns: 2.4rem 1fr 2.4rem;
   align-items: center;
   gap: .65rem;
-  margin: .8rem auto 0;
+  margin: 1.45rem auto 0;
   font-size: 1.18rem;
   font-weight: 500;
 }
@@ -50,6 +51,36 @@
   min-width: 0;
   accent-color: var(--accent);
   cursor: ew-resize;
+}
+.slide-hint {
+  position: absolute;
+  grid-column: 2 / 3;
+  bottom: calc(50% + 10px);
+  /* Anchor the arrow within the slider's column, allowing for the thumb radius. */
+  left: calc(8px + (100% - 16px) * var(--position, 0));
+  right: -2rem;
+  display: flex;
+  align-items: center;
+  gap: .2em;
+  color: var(--accent);
+  font: italic clamp(.9rem, 4.15vw, 1.2rem)/1.05 var(--serif);
+  text-align: left;
+  text-wrap: balance;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0;
+}
+.slide-hint svg { flex: none; width: 2.15em; height: 1.12em; margin-top: .25em; }
+.slide-hint.visible { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .slide-hint { transition: opacity .18s; }
+  .slide-hint.visible { animation: blink-hint 1.5s ease-in-out .5s infinite; }
+  .slide-hint.visible path { stroke-dasharray: 1; animation: draw-hint .48s ease-out both; }
+  @keyframes blink-hint {
+    0%, 25%, 75%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+  @keyframes draw-hint { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 }
 .experiment label { display: block; color: var(--sub); font-size: .88rem; margin-bottom: 1.1rem; }
 .experiment label strong { margin-left: .4rem; color: var(--ink); }
